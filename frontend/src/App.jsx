@@ -189,7 +189,7 @@ function App() {
       <header className="glass-card p-6 md:p-8">
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <h1 className="text-3xl font-semibold tracking-tight text-white md:text-4xl">
-            Small Business Survival Predictor
+            Lowrisk
           </h1>
           <label className="text-sm text-slate-300">
             User ID
