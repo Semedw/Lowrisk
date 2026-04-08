@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  @apply m-0 min-h-screen bg-slate-950 text-slate-100;
+  background-image: radial-gradient(circle at top, rgba(30, 41, 59, 0.8), #020617 45%);
+}
+
+#root {
+  @apply mx-auto min-h-screen w-full max-w-7xl p-6 md:p-10;
+}
+
+.glass-card {
+  @apply rounded-2xl border border-white/10 bg-panel backdrop-blur-xl shadow-glass;
+}
